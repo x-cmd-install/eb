@@ -1,12 +1,35 @@
-- repo: pclinuxos
+- repo: devuan_4_0
+  subrepo: chimaera/main
   srcname: eb
+  binnames:
+    - libeb16
+    - libeb16-dev
+    - eb-utils
+    - eb-doc
   visiblename: eb
   version: 4.4.3
-  origversion: 4.4.3-1pclos2025
+  origversion: 4.4.3-13
   status: newest
-  summary: Library for reading EB/EPWING files
+  maintainers:
+    - tats@debian.org
   categories:
-    - System/Internationalization
+    - libs
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: eb
+  binnames:
+    - libeb16t64
+    - libeb16-dev
+    - eb-utils
+    - eb-doc
+  visiblename: eb
+  version: 4.4.3
+  origversion: 4.4.3-14.4
+  status: newest
+  maintainers:
+    - tats@debian.org
+  categories:
+    - libs
 - repo: alt_p11
   srcname: eb
   binnames:
@@ -151,38 +174,6 @@
   status: newest
   maintainers:
     - tats@debian.org
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: eb
-  binnames:
-    - libeb16
-    - libeb16-dev
-    - eb-utils
-    - eb-doc
-  visiblename: eb
-  version: 4.4.3
-  origversion: 4.4.3-13
-  status: newest
-  maintainers:
-    - tats@debian.org
-  categories:
-    - libs
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: eb
-  binnames:
-    - libeb16t64
-    - libeb16-dev
-    - eb-utils
-    - eb-doc
-  visiblename: eb
-  version: 4.4.3
-  origversion: 4.4.3-14.4
-  status: newest
-  maintainers:
-    - tats@debian.org
-  categories:
-    - libs
 - repo: epel_7
   srcname: eb
   visiblename: eb
@@ -269,22 +260,6 @@
     - BSD-3-Clause
   categories:
     - Unspecified
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: eb
-  binnames:
-    - libeb16t64
-    - libeb16-dev
-    - eb-utils
-    - eb-doc
-  visiblename: eb
-  version: 4.4.3
-  origversion: 4.4.3-14.3
-  status: newest
-  maintainers:
-    - tats@debian.org
-  categories:
-    - libs
 - repo: fedora_43
   subrepo: release
   srcname: eb
@@ -370,6 +345,24 @@
     - BSD
   categories:
     - dev-libs
+- repo: openmandriva_rolling
+  subrepo: main/release
+  srcname: eb
+  binnames:
+    - eb
+    - lib64eb16
+    - lib64eb-devel
+  visiblename: eb
+  version: 4.4.3
+  origversion: 4.4.3-2
+  status: newest
+  summary: Library for reading EB/EPWING files
+  maintainers:
+    - bero+massbuild@lindev.ch
+  licenses:
+    - BSD-like
+  categories:
+    - System/Internationalization
 - repo: gentoo
   srcname: dev-libs/eb
   visiblename: dev-libs/eb
@@ -451,17 +444,6 @@
     - BSD
   categories:
     - dev-libs
-- repo: pclinuxos
-  srcname: eb
-  visiblename: eb
-  version: 4.2.2
-  origversion: 4.2.2-3pclos2007
-  status: legacy
-  summary: Eb is a library for reading EB/EPWING files
-  maintainers:
-    - texstar@gmail.com
-  categories:
-    - System/Internationalization
 - repo: macports
   srcname: textproc/eb
   binname: eb
@@ -566,44 +548,6 @@
     - BSD-like
   categories:
     - System/Internationalization
-- repo: openmandriva_rolling
-  subrepo: main/release
-  srcname: eb
-  binnames:
-    - eb
-    - lib64eb16
-    - lib64eb-devel
-  visiblename: eb
-  version: 4.4.3
-  origversion: 4.4.3-2
-  status: newest
-  summary: Library for reading EB/EPWING files
-  maintainers:
-    - bero+massbuild@lindev.ch
-  licenses:
-    - BSD-like
-  categories:
-    - System/Internationalization
-- repo: openmandriva_cooker
-  subrepo: main/release
-  srcname: eb
-  binnames:
-    - eb
-    - lib64eb16
-    - lib64eb-devel
-    - eb-debuginfo
-    - eb-debugsource
-  visiblename: eb
-  version: 4.4.3
-  origversion: 4.4.3-1
-  status: newest
-  summary: Library for reading EB/EPWING files
-  maintainers:
-    - bero+massbuild@lindev.ch
-  licenses:
-    - BSD-like
-  categories:
-    - System/Internationalization
 - repo: openmandriva_cooker
   subrepo: main/release
   srcname: eb
@@ -682,6 +626,22 @@
   categories:
     - libs
 - repo: parrot
+  subrepo: parrot-updates/main
+  srcname: eb
+  binnames:
+    - libeb16t64
+    - libeb16-dev
+    - eb-utils
+    - eb-doc
+  visiblename: eb
+  version: 4.4.3
+  origversion: 4.4.3-14.3
+  status: newest
+  maintainers:
+    - tats@debian.org
+  categories:
+    - libs
+- repo: parrot
   subrepo: parrot/main
   srcname: eb
   binnames:
@@ -697,6 +657,26 @@
     - tats@debian.org
   categories:
     - libs
+- repo: pclinuxos
+  srcname: eb
+  visiblename: eb
+  version: 4.2.2
+  origversion: 4.2.2-3pclos2007
+  status: legacy
+  summary: Eb is a library for reading EB/EPWING files
+  maintainers:
+    - texstar@gmail.com
+  categories:
+    - System/Internationalization
+- repo: pclinuxos
+  srcname: eb
+  visiblename: eb
+  version: 4.4.3
+  origversion: 4.4.3-1pclos2025
+  status: newest
+  summary: Library for reading EB/EPWING files
+  categories:
+    - System/Internationalization
 - repo: pkgsrc_2026_2
   srcname: textproc/eb
   binname: eb
