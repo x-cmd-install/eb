@@ -49,33 +49,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 11 · **Merged PRs**: 218 · **Open PRs**: 8 · **Closed issues**: 10 · **Open issues**: 6 · **Commits**: 578
+- **Releases**: 11 · **Merged PRs**: 218 · **Open PRs**: 9 · **Closed issues**: 10 · **Open issues**: 6 · **Commits**: 578
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 5 | 4 | 0 | 0 | 32 |
-| last60d | 2026-10-13 | 0 | 5 | 4 | 0 | 0 | 38 |
-| 90d | 2026-09-13 | 0 | 5 | 6 | 0 | 0 | 38 |
-| last180d | 2026-06-15 | 0 | 12 | 6 | 0 | 0 | 50 |
-| 360d | 2025-12-17 | 0 | 13 | 6 | 0 | 0 | 50 |
-| last720d | 2024-12-22 | 0 | 20 | 8 | 1 | 0 | 90 |
-
-## Distribution status
-
-Reported by **71** distros on [repology.org](https://repology.org/project/eb). **66** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `4.4.3` | ✅ latest |
-| Debian 14 | `4.4.3` | ✅ latest |
-| Debian 13 | `4.4.3` | ✅ latest |
-| Ubuntu 26.04 LTS | `4.4.3` | ✅ latest |
-| Ubuntu 24.04 LTS | `4.4.3` | ✅ latest |
-| Fedora rawhide | `4.4.3` | ✅ latest |
-| Void | `4.4.3` | ✅ latest |
-| openSUSE Tumbleweed | `4.4.3` | ✅ latest |
+| 30d | 2026-11-13 | 0 | 0 | 3 | 0 | 0 | 32 |
+| last60d | 2026-10-14 | 0 | 5 | 5 | 0 | 0 | 38 |
+| 90d | 2026-09-14 | 0 | 5 | 7 | 0 | 0 | 38 |
+| last180d | 2026-06-16 | 0 | 12 | 7 | 0 | 0 | 50 |
+| 360d | 2025-12-18 | 0 | 13 | 7 | 0 | 0 | 50 |
+| last720d | 2024-12-23 | 0 | 20 | 9 | 1 | 0 | 90 |
 
 ## Improve this data
 
@@ -86,4 +71,4 @@ Install metadata for eb lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:20:51Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:46:18Z._
