@@ -49,18 +49,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 11 · **Merged PRs**: 218 · **Open PRs**: 9 · **Closed issues**: 10 · **Open issues**: 6 · **Commits**: 578
+- **Releases**: 11 · **Merged PRs**: 218 · **Open PRs**: 11 · **Closed issues**: 10 · **Open issues**: 6 · **Commits**: 578
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 1 | 0 | 0 | 32 |
-| last60d | 2026-10-25 | 0 | 5 | 5 | 0 | 0 | 38 |
-| 90d | 2026-09-25 | 0 | 5 | 6 | 0 | 0 | 38 |
-| last180d | 2026-06-27 | 0 | 12 | 7 | 0 | 0 | 50 |
-| 360d | 2025-12-29 | 0 | 13 | 7 | 0 | 0 | 50 |
-| last720d | 2025-01-03 | 0 | 20 | 9 | 1 | 0 | 90 |
+| 30d | 2026-11-25 | 0 | 0 | 3 | 0 | 0 | 32 |
+| last60d | 2026-10-26 | 0 | 5 | 7 | 0 | 0 | 38 |
+| 90d | 2026-09-26 | 0 | 5 | 8 | 0 | 0 | 38 |
+| last180d | 2026-06-28 | 0 | 12 | 9 | 0 | 0 | 50 |
+| 360d | 2025-12-30 | 0 | 13 | 9 | 0 | 0 | 50 |
+| last720d | 2025-01-04 | 0 | 20 | 11 | 1 | 0 | 90 |
 
 ## Improve this data
 
@@ -71,4 +71,4 @@ Install metadata for eb lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:35:10Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:40:48Z._
