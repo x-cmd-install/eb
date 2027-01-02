@@ -55,12 +55,27 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last60d | 2026-11-02 | 0 | 5 | 7 | 0 | 0 | 37 |
-| 90d | 2026-10-03 | 0 | 5 | 8 | 0 | 0 | 38 |
-| last180d | 2026-07-05 | 0 | 12 | 9 | 0 | 0 | 50 |
-| 360d | 2026-01-06 | 0 | 13 | 9 | 0 | 0 | 50 |
-| last720d | 2025-01-11 | 0 | 19 | 11 | 1 | 0 | 90 |
+| 30d | 2026-12-03 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last60d | 2026-11-03 | 0 | 5 | 7 | 0 | 0 | 37 |
+| 90d | 2026-10-04 | 0 | 5 | 8 | 0 | 0 | 38 |
+| last180d | 2026-07-06 | 0 | 12 | 9 | 0 | 0 | 50 |
+| 360d | 2026-01-07 | 0 | 13 | 9 | 0 | 0 | 50 |
+| last720d | 2025-01-12 | 0 | 19 | 11 | 1 | 0 | 90 |
+
+## Distribution status
+
+Reported by **71** distros on [repology.org](https://repology.org/project/eb). **66** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `4.4.3` | ✅ latest |
+| Debian 14 | `4.4.3` | ✅ latest |
+| Debian 13 | `4.4.3` | ✅ latest |
+| Ubuntu 26.04 LTS | `4.4.3` | ✅ latest |
+| Ubuntu 24.04 LTS | `4.4.3` | ✅ latest |
+| Fedora rawhide | `4.4.3` | ✅ latest |
+| Void | `4.4.3` | ✅ latest |
+| openSUSE Tumbleweed | `4.4.3` | ✅ latest |
 
 ## Improve this data
 
@@ -71,4 +86,4 @@ Install metadata for eb lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:25:19Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:54:20Z._
